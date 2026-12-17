@@ -42,3 +42,7 @@ Features:
 
 Todo:
     - use table.concat instead of appends in the reconstructors
+
+## See also
+
+[Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) — virtualization beyond minification.
